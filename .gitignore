@@ -1,0 +1,39 @@
+# Audio files
+*.wav
+*.mp3
+*.flac
+*.ogg
+*.aiff
+*.m4a
+
+# Data directories (Samples and Processed)
+data_set/
+Processed/
+Samples/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.venv/
+venv/
+ENV/
+env/
+.env
+
+# Project logs and temporary artifacts
+*.log
+master_output.txt
+definitive_output.txt
+report_log.txt
+processing.log
+
+# Imaging and Reports
+*.png
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
